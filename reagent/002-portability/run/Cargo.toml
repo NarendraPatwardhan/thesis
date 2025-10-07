@@ -1,0 +1,12 @@
+[package]
+name = "run"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+wasmtime = "28.0.0"
+protocol = { path = "../protocol" }
+sys = { path = "../sys" }
+anyhow = "1.0.94"
+dotenvy = "0.15.7"
