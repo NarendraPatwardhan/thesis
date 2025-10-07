@@ -1,3 +1,5 @@
+use std::collections::HashMap;
+
 use crate::mem::{mem_get, mem_read, mem_write};
 use crate::status::{EBOUND, ENOENT, ENOMEM, ETRFM, SUCCESS};
 use crate::Context;
@@ -132,6 +134,66 @@ where
                     0
                 }
             }
+        }
+    }
+}
+
+pub fn create_lzw_compress_func(
+) -> impl Fn(Caller<'_, Context>, u32) -> (u32, u32) + Send + Sync + 'static {
+    |mut caller: Caller<'_, Context>, ptr: u32| -> (u32, u32) {
+        // Read the length-prefixed input data from Wasm memory
+        let data = match mem_read(&mut caller, ptr, |bytes| {
+            protocol::from_bytes::<Vec<u8>>(&bytes).map_err(|e| e.into())
+        }) {
+            Ok(data) => data,
+            Err(_) => return (0, ETRFM),
+        };
+
+        // 1. Initialize dictionary with all single-byte values
+        let mut dict_size: u16 = 256;
+        let mut dictionary: HashMap<Vec<u8>, u16> =
+            (0..=255u8).map(|i| (vec![i], i as u16)).collect();
+
+        let mut w = Vec::new();
+        let mut result_codes = Vec::<u16>::new();
+
+        // 2. Iterate through input data
+        for &byte in &data {
+            let mut wc = w.clone();
+            wc.push(byte);
+
+            if dictionary.contains_key(&wc) {
+                w = wc;
+            } else {
+                result_codes.push(dictionary[&w]);
+
+                // Add new sequence to dictionary, checking for size limit
+                if dict_size < u16::MAX {
+                    dictionary.insert(wc, dict_size);
+                    dict_size += 1;
+                }
+
+                w = vec![byte];
+            }
+        }
+
+        // 3. Output code for the last remaining sequence
+        if !w.is_empty() {
+            result_codes.push(dictionary[&w]);
+        }
+
+        // 4. Convert the Vec<u16> of codes into a flat Vec<u8> (little-endian)
+        let mut output_bytes = Vec::with_capacity(result_codes.len() * 2);
+        for code in result_codes {
+            output_bytes.extend_from_slice(&code.to_le_bytes());
+        }
+
+        // 5. Write the final length-prefixed byte slice back to Wasm memory
+        match mem_write(&mut caller, output_bytes, |v| {
+            to_bytes(&v).map_err(|e| e.into())
+        }) {
+            Ok(result_ptr) => (result_ptr, SUCCESS),
+            Err(_) => (0, ENOMEM),
         }
     }
 }

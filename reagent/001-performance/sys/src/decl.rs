@@ -50,6 +50,10 @@ pub const IMPORTS: &str = r#"
         ;; $fs.rm
         ;; Params: {path: ptr(String)}, Returns: {error: u32}
         (import "fs" "rm" (func $fs.rm (param i32) (result i32)))
+
+        ;; $algo.lzw_compress
+        ;; Params: {ptr: ptr(Bytes)}, Returns: {res_ptr: ptr(Bytes), err: u32}
+        (import "algo" "lzw_compress" (func $algo.lzw_compress (param i32) (result i32 i32)))
         "#;
 pub const MEMDECL: &str = r#"
         (memory $mem.tape 1)

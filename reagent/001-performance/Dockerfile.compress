@@ -1,0 +1,11 @@
+# Use a slim Python base image
+FROM python:3.12-slim
+
+# Set the working directory
+WORKDIR /app
+
+# Copy the LZW compression script into the container
+COPY compress.py .
+
+# The command to run when the container starts
+ENTRYPOINT ["python", "compress.py"]

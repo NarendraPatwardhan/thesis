@@ -126,6 +126,7 @@ impl Runner {
         linker.func_wrap("fs", "write", fs::create_write_func())?;
         linker.func_wrap("fs", "append", fs::create_append_func())?;
         linker.func_wrap("fs", "rm", fs::create_rm_func())?;
+        linker.func_wrap("algo", "lzw_compress", c::create_lzw_compress_func())?;
 
         Ok(Self {
             engine,
