@@ -1,0 +1,556 @@
+[
+  {
+    "range": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "File/Mem Ops (read, write, open, mmap, etc.)",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "WASM uses `read`/`write` for logging and FS via FFI; `mmap` is used by the wasmtime runtime."
+  },
+  {
+    "range": [13, 14, 15],
+    "description": "Signal Handling (rt_sigaction, rt_sigprocmask, rt_sigreturn)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [16],
+    "description": "ioctl",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [17, 18, 19, 20, 21, 22, 23],
+    "description": "Advanced File/Pipe Ops (pread64, readv, pipe, select)",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "WASM file access (`$fs.*`) triggers some of these indirectly."
+  },
+  {
+    "range": [24],
+    "description": "sched_yield",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [25],
+    "description": "mremap",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "The wasmtime runtime may use this for memory growth."
+  },
+  {
+    "range": [26, 27, 28, 29, 30, 31],
+    "description": "Memory/IPC Ops (msync, madvise, shmget)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [32, 33, 34, 35, 36, 37, 38],
+    "description": "FD/Signal/Time Ops (dup, pause, nanosleep, alarm)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [39],
+    "description": "getpid",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": "Docker namespaces PID, so it returns a container-local PID."
+  },
+  {
+    "range": [40],
+    "description": "sendfile",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55],
+    "description": "Socket/Network Ops",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": "WASM has no networking FFI functions provided."
+  },
+  {
+    "range": [56, 57, 58, 59, 60, 61, 62],
+    "description": "Process Management (clone, fork, execve, exit, kill)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "`clone`, `fork`, `vfork` are blocked by default Docker seccomp. Others are allowed."
+  },
+  {
+    "range": [63],
+    "description": "uname",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [64, 65, 66, 67, 68, 69, 70, 71],
+    "description": "System V IPC (semaphores, shared memory, message queues)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [
+      72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89,
+      90, 91, 92, 93, 94, 95
+    ],
+    "description": "File System Ops (fcntl, fsync, getdents, chdir, link, chmod)",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "WASM has limited, relative-path-only FS access."
+  },
+  {
+    "range": [96, 97, 98, 99, 100, 101],
+    "description": "Time/Resource/Trace Ops",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "`ptrace` is blocked by default Docker seccomp. Others are allowed."
+  },
+  {
+    "range": [
+      102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116,
+      117, 118, 119, 120, 121, 122, 123, 124, 125, 126
+    ],
+    "description": "Process Identity (getuid, setuid, getgid, setgid, capget)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": "Permissions are limited by user namespaces in Docker."
+  },
+  {
+    "range": [127, 128, 129, 130, 131],
+    "description": "Advanced Signal Ops",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [132, 133, 134, 135],
+    "description": "Misc File/Lib/Proc Ops (utime, mknod, uselib, personality)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "`uselib` and `personality` are blocked by default Docker seccomp."
+  },
+  {
+    "range": [136, 137, 138],
+    "description": "Filesystem Statistics (ustat, statfs, fstatfs)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [139],
+    "description": "sysfs",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152],
+    "description": "Scheduler/Memlock (getpriority, sched_setscheduler, mlock)",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "WASM runtime might use `mprotect` (syscall 10), but other scheduler calls are not exposed."
+  },
+  {
+    "range": [153, 154, 155, 156],
+    "description": "System Control (vhangup, modify_ldt, pivot_root, _sysctl)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "All are blocked by default Docker seccomp."
+  },
+  {
+    "range": [157, 158],
+    "description": "prctl, arch_prctl",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [159],
+    "description": "adjtimex",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [160],
+    "description": "setrlimit",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [161],
+    "description": "chroot",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [162],
+    "description": "sync",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [163, 164, 165, 166, 167, 168, 169, 170, 171],
+    "description": "Privileged System Control (acct, settimeofday, mount, swapon, reboot)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "All are blocked by default Docker seccomp."
+  },
+  {
+    "range": [172, 173],
+    "description": "I/O Port Permissions (iopl, ioperm)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [174, 175, 176],
+    "description": "Kernel Module Loading (init_module, delete_module)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [177, 178, 179, 180, 181, 182, 183],
+    "description": "Legacy/Specialized Ops (get_kernel_syms, quotactl, afs_syscall)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Various syscalls blocked by default Docker seccomp."
+  },
+  {
+    "range": [
+      184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198,
+      199
+    ],
+    "description": "Misc/XATTR Ops (tuxcall, gettid, setxattr)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [200],
+    "description": "tkill",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [201],
+    "description": "time",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [202],
+    "description": "futex",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "Can be used by the runtime or stdlib for locking (e.g., `println!`)."
+  },
+  {
+    "range": [
+      203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217,
+      218, 219, 220, 221
+    ],
+    "description": "Scheduling/AIO/Epoll (sched_setaffinity, io_setup, epoll_create)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [222, 223, 224, 225, 226, 227, 228, 229, 230],
+    "description": "Timers/Clocks (timer_create, clock_settime)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "`clock_settime` is blocked by default Docker seccomp. Others are allowed."
+  },
+  {
+    "range": [231],
+    "description": "exit_group",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "WASM's exit triggers the runner process to exit."
+  },
+  {
+    "range": [232, 233, 234, 235],
+    "description": "Epoll/Signal/Time Ops (epoll_wait, tgkill, utimes)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [236],
+    "description": "vserver",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [237, 238, 239],
+    "description": "NUMA Memory Policy (mbind, set_mempolicy)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [240, 241, 242, 243, 244, 245],
+    "description": "POSIX Message Queues (mq_open, mq_timedsend)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [246],
+    "description": "kexec_load",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [247],
+    "description": "waitid",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [248, 249, 250],
+    "description": "Kernel Keyring (add_key, request_key, keyctl)",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [251, 252],
+    "description": "I/O Priority (ioprio_set, ioprio_get)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [
+      253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267,
+      268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281
+    ],
+    "description": "Modern FS/IPC (inotify, openat, splice)",
+    "python": true,
+    "docker": true,
+    "ours": true,
+    "notes": "`openat` and related FS calls are used by WASM runner FFI."
+  },
+  {
+    "range": [282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294],
+    "description": "Event/Signal File Descriptors (signalfd, timerfd, eventfd, pipe2)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [295, 296, 297, 298, 299, 300, 301],
+    "description": "Advanced R/W/Perf/Fanotify (preadv, perf_event_open, fanotify_init)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [302, 303],
+    "description": "prlimit64, name_to_handle_at",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [304],
+    "description": "open_by_handle_at",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [305],
+    "description": "clock_adjtime",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [306, 307],
+    "description": "syncfs, sendmmsg",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [308],
+    "description": "setns",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [309, 310, 311, 312],
+    "description": "CPU/VM Ops (getcpu, process_vm_readv, kcmp)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [313],
+    "description": "finit_module",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [314, 315, 316, 317, 318, 319],
+    "description": "Modern Sched/FS/Sec (sched_setattr, renameat2, seccomp, getrandom)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [320, 321],
+    "description": "kexec_file_load, bpf",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [322],
+    "description": "execveat",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [323],
+    "description": "userfaultfd",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334],
+    "description": "Modern Mem/File/rseq (membarrier, copy_file_range, pkey_mprotect, statx, rseq)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [424],
+    "description": "pidfd_send_signal",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [425, 426, 427],
+    "description": "io_uring Ops (io_uring_setup, io_uring_enter)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [428, 429],
+    "description": "open_tree, move_mount",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Blocked by default Docker seccomp."
+  },
+  {
+    "range": [430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441],
+    "description": "Modern FS/pidfd Ops (fsopen, fsmount, clone3, openat2, pidfd_getfd)",
+    "python": true,
+    "docker": true,
+    "ours": false,
+    "notes": ""
+  },
+  {
+    "range": [
+      442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456,
+      457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467
+    ],
+    "description": "Very Modern Mount/Landlock/LSM Ops",
+    "python": true,
+    "docker": false,
+    "ours": false,
+    "notes": "Most new syscalls are blocked by Docker's conservative default profile until explicitly added."
+  }
+]

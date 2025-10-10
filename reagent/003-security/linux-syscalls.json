@@ -1,0 +1,2282 @@
+[
+  {
+    "number": 0,
+    "name": "read",
+    "description": "read from a file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 1,
+    "name": "write",
+    "description": "write to a file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 2,
+    "name": "open",
+    "description": "open and possibly create a file",
+    "categories": [0]
+  },
+  {
+    "number": 3,
+    "name": "close",
+    "description": "close a file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 4,
+    "name": "stat",
+    "description": "get file status",
+    "categories": [0]
+  },
+  {
+    "number": 5,
+    "name": "fstat",
+    "description": "get file status",
+    "categories": [0]
+  },
+  {
+    "number": 6,
+    "name": "lstat",
+    "description": "get file status",
+    "categories": [0]
+  },
+  {
+    "number": 7,
+    "name": "poll",
+    "description": "wait for some event on a file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 8,
+    "name": "lseek",
+    "description": "reposition read/write file offset",
+    "categories": [0]
+  },
+  {
+    "number": 9,
+    "name": "mmap",
+    "description": "map or unmap files or devices into memory",
+    "categories": [0, 2]
+  },
+  {
+    "number": 10,
+    "name": "mprotect",
+    "description": "set protection on a region of memory",
+    "categories": [2]
+  },
+  {
+    "number": 11,
+    "name": "munmap",
+    "description": "unmap files or devices from memory",
+    "categories": [2]
+  },
+  {
+    "number": 12,
+    "name": "brk",
+    "description": "change data segment size",
+    "categories": [2]
+  },
+  {
+    "number": 13,
+    "name": "rt_sigaction",
+    "description": "examine and change a signal action",
+    "categories": [1, 4]
+  },
+  {
+    "number": 14,
+    "name": "rt_sigprocmask",
+    "description": "examine and change blocked signals",
+    "categories": [1, 4]
+  },
+  {
+    "number": 15,
+    "name": "rt_sigreturn",
+    "description": "return from signal handler and cleanup stack frame",
+    "categories": [1, 4]
+  },
+  {
+    "number": 16,
+    "name": "ioctl",
+    "description": "control device",
+    "categories": [0, 3, 5]
+  },
+  {
+    "number": 17,
+    "name": "pread64",
+    "description": "read from a file descriptor at a given offset",
+    "categories": [0]
+  },
+  {
+    "number": 18,
+    "name": "pwrite64",
+    "description": "write to a file descriptor at a given offset",
+    "categories": [0]
+  },
+  {
+    "number": 19,
+    "name": "readv",
+    "description": "read data into multiple buffers",
+    "categories": [0]
+  },
+  {
+    "number": 20,
+    "name": "writev",
+    "description": "write data from multiple buffers",
+    "categories": [0]
+  },
+  {
+    "number": 21,
+    "name": "access",
+    "description": "check user's permissions for a file",
+    "categories": [0]
+  },
+  {
+    "number": 22,
+    "name": "pipe",
+    "description": "create pipe",
+    "categories": [4]
+  },
+  {
+    "number": 23,
+    "name": "select",
+    "description": "synchronous I/O multiplexing",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 24,
+    "name": "sched_yield",
+    "description": "yield the processor",
+    "categories": [1]
+  },
+  {
+    "number": 25,
+    "name": "mremap",
+    "description": "remap a virtual memory address",
+    "categories": [2]
+  },
+  {
+    "number": 26,
+    "name": "msync",
+    "description": "synchronize a file with a memory map",
+    "categories": [0, 2]
+  },
+  {
+    "number": 27,
+    "name": "mincore",
+    "description": "determine whether pages are resident in memory",
+    "categories": [2]
+  },
+  {
+    "number": 28,
+    "name": "madvise",
+    "description": "give advice about use of memory",
+    "categories": [2]
+  },
+  {
+    "number": 29,
+    "name": "shmget",
+    "description": "allocates a System V shared memory segment",
+    "categories": [2, 4]
+  },
+  {
+    "number": 30,
+    "name": "shmat",
+    "description": "attaches the System V shared memory segment",
+    "categories": [2, 4]
+  },
+  {
+    "number": 31,
+    "name": "shmctl",
+    "description": "System V shared memory control",
+    "categories": [2, 4]
+  },
+  {
+    "number": 32,
+    "name": "dup",
+    "description": "duplicate a file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 33,
+    "name": "dup2",
+    "description": "duplicate a file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 34,
+    "name": "pause",
+    "description": "wait for signal",
+    "categories": [1, 4]
+  },
+  {
+    "number": 35,
+    "name": "nanosleep",
+    "description": "high-resolution sleep",
+    "categories": [1, 5]
+  },
+  {
+    "number": 36,
+    "name": "getitimer",
+    "description": "get value of an interval timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 37,
+    "name": "alarm",
+    "description": "set an alarm clock for delivery of a signal",
+    "categories": [1, 4]
+  },
+  {
+    "number": 38,
+    "name": "setitimer",
+    "description": "set value of an interval timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 39,
+    "name": "getpid",
+    "description": "get process identification",
+    "categories": [1]
+  },
+  {
+    "number": 40,
+    "name": "sendfile",
+    "description": "transfer data between file descriptors",
+    "categories": [0, 3]
+  },
+  {
+    "number": 41,
+    "name": "socket",
+    "description": "create an endpoint for communication",
+    "categories": [3]
+  },
+  {
+    "number": 42,
+    "name": "connect",
+    "description": "initiate a connection on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 43,
+    "name": "accept",
+    "description": "accept a connection on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 44,
+    "name": "sendto",
+    "description": "send a message on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 45,
+    "name": "recvfrom",
+    "description": "receive a message from a socket",
+    "categories": [3]
+  },
+  {
+    "number": 46,
+    "name": "sendmsg",
+    "description": "send a message on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 47,
+    "name": "recvmsg",
+    "description": "receive a message from a socket",
+    "categories": [3]
+  },
+  {
+    "number": 48,
+    "name": "shutdown",
+    "description": "shut down part of a full-duplex connection",
+    "categories": [3]
+  },
+  {
+    "number": 49,
+    "name": "bind",
+    "description": "bind a name to a socket",
+    "categories": [3]
+  },
+  {
+    "number": 50,
+    "name": "listen",
+    "description": "listen for connections on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 51,
+    "name": "getsockname",
+    "description": "get socket name",
+    "categories": [3]
+  },
+  {
+    "number": 52,
+    "name": "getpeername",
+    "description": "get name of connected peer socket",
+    "categories": [3]
+  },
+  {
+    "number": 53,
+    "name": "socketpair",
+    "description": "create a pair of connected sockets",
+    "categories": [3, 4]
+  },
+  {
+    "number": 54,
+    "name": "setsockopt",
+    "description": "set options on sockets",
+    "categories": [3]
+  },
+  {
+    "number": 55,
+    "name": "getsockopt",
+    "description": "get options on sockets",
+    "categories": [3]
+  },
+  {
+    "number": 56,
+    "name": "clone",
+    "description": "create a child process",
+    "categories": [1]
+  },
+  {
+    "number": 57,
+    "name": "fork",
+    "description": "create a child process",
+    "categories": [1]
+  },
+  {
+    "number": 58,
+    "name": "vfork",
+    "description": "create a child process and block parent",
+    "categories": [1]
+  },
+  {
+    "number": 59,
+    "name": "execve",
+    "description": "execute program",
+    "categories": [1]
+  },
+  {
+    "number": 60,
+    "name": "exit",
+    "description": "terminate the calling process",
+    "categories": [1]
+  },
+  {
+    "number": 61,
+    "name": "wait4",
+    "description": "wait for process to change state",
+    "categories": [1]
+  },
+  {
+    "number": 62,
+    "name": "kill",
+    "description": "send signal to a process",
+    "categories": [1, 4]
+  },
+  {
+    "number": 63,
+    "name": "uname",
+    "description": "get name and information about current kernel",
+    "categories": [5]
+  },
+  {
+    "number": 64,
+    "name": "semget",
+    "description": "get a System V semaphore set identifier",
+    "categories": [4]
+  },
+  {
+    "number": 65,
+    "name": "semop",
+    "description": "System V semaphore operations",
+    "categories": [4]
+  },
+  {
+    "number": 66,
+    "name": "semctl",
+    "description": "System V semaphore control operations",
+    "categories": [4]
+  },
+  {
+    "number": 67,
+    "name": "shmdt",
+    "description": "detaches the System V shared memory segment",
+    "categories": [2, 4]
+  },
+  {
+    "number": 68,
+    "name": "msgget",
+    "description": "get a System V message queue identifier",
+    "categories": [4]
+  },
+  {
+    "number": 69,
+    "name": "msgsnd",
+    "description": "send a message",
+    "categories": [4]
+  },
+  {
+    "number": 70,
+    "name": "msgrcv",
+    "description": "receive a message",
+    "categories": [4]
+  },
+  {
+    "number": 71,
+    "name": "msgctl",
+    "description": "System V message control operations",
+    "categories": [4]
+  },
+  {
+    "number": 72,
+    "name": "fcntl",
+    "description": "manipulate file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 73,
+    "name": "flock",
+    "description": "apply or remove an advisory lock on an open file",
+    "categories": [0]
+  },
+  {
+    "number": 74,
+    "name": "fsync",
+    "description": "synchronize a file's in-core state with storage device",
+    "categories": [0]
+  },
+  {
+    "number": 75,
+    "name": "fdatasync",
+    "description": "synchronize a file's in-core state with storage device",
+    "categories": [0]
+  },
+  {
+    "number": 76,
+    "name": "truncate",
+    "description": "truncate a file to a specified length",
+    "categories": [0]
+  },
+  {
+    "number": 77,
+    "name": "ftruncate",
+    "description": "truncate a file to a specified length",
+    "categories": [0]
+  },
+  {
+    "number": 78,
+    "name": "getdents",
+    "description": "get directory entries",
+    "categories": [0]
+  },
+  {
+    "number": 79,
+    "name": "getcwd",
+    "description": "get current working directory",
+    "categories": [0]
+  },
+  {
+    "number": 80,
+    "name": "chdir",
+    "description": "change working directory",
+    "categories": [0, 1]
+  },
+  {
+    "number": 81,
+    "name": "fchdir",
+    "description": "change working directory",
+    "categories": [0, 1]
+  },
+  {
+    "number": 82,
+    "name": "rename",
+    "description": "change the name or location of a file",
+    "categories": [0]
+  },
+  {
+    "number": 83,
+    "name": "mkdir",
+    "description": "create a directory",
+    "categories": [0]
+  },
+  {
+    "number": 84,
+    "name": "rmdir",
+    "description": "delete a directory",
+    "categories": [0]
+  },
+  {
+    "number": 85,
+    "name": "creat",
+    "description": "create a file",
+    "categories": [0]
+  },
+  {
+    "number": 86,
+    "name": "link",
+    "description": "make a new name for a file",
+    "categories": [0]
+  },
+  {
+    "number": 87,
+    "name": "unlink",
+    "description": "delete a name and possibly the file it refers to",
+    "categories": [0]
+  },
+  {
+    "number": 88,
+    "name": "symlink",
+    "description": "make a new name for a file",
+    "categories": [0]
+  },
+  {
+    "number": 89,
+    "name": "readlink",
+    "description": "read value of a symbolic link",
+    "categories": [0]
+  },
+  {
+    "number": 90,
+    "name": "chmod",
+    "description": "change permissions of a file",
+    "categories": [0]
+  },
+  {
+    "number": 91,
+    "name": "fchmod",
+    "description": "change permissions of a file",
+    "categories": [0]
+  },
+  {
+    "number": 92,
+    "name": "chown",
+    "description": "change ownership of a file",
+    "categories": [0]
+  },
+  {
+    "number": 93,
+    "name": "fchown",
+    "description": "change ownership of a file",
+    "categories": [0]
+  },
+  {
+    "number": 94,
+    "name": "lchown",
+    "description": "change ownership of a file",
+    "categories": [0]
+  },
+  {
+    "number": 95,
+    "name": "umask",
+    "description": "set file mode creation mask",
+    "categories": [0, 1]
+  },
+  {
+    "number": 96,
+    "name": "gettimeofday",
+    "description": "get time",
+    "categories": [5]
+  },
+  {
+    "number": 97,
+    "name": "getrlimit",
+    "description": "get resource limits",
+    "categories": [1]
+  },
+  {
+    "number": 98,
+    "name": "getrusage",
+    "description": "get resource usage",
+    "categories": [1]
+  },
+  {
+    "number": 99,
+    "name": "sysinfo",
+    "description": "returns information on overall system statistics",
+    "categories": [5]
+  },
+  {
+    "number": 100,
+    "name": "times",
+    "description": "get process times",
+    "categories": [1]
+  },
+  {
+    "number": 101,
+    "name": "ptrace",
+    "description": "process trace",
+    "categories": [1]
+  },
+  {
+    "number": 102,
+    "name": "getuid",
+    "description": "get user identity",
+    "categories": [1]
+  },
+  {
+    "number": 103,
+    "name": "syslog",
+    "description": "read and/or clear kernel message ring buffer",
+    "categories": [5]
+  },
+  {
+    "number": 104,
+    "name": "getgid",
+    "description": "get group identity",
+    "categories": [1]
+  },
+  {
+    "number": 105,
+    "name": "setuid",
+    "description": "set user identity",
+    "categories": [1]
+  },
+  {
+    "number": 106,
+    "name": "setgid",
+    "description": "set group identity",
+    "categories": [1]
+  },
+  {
+    "number": 107,
+    "name": "geteuid",
+    "description": "get user identity",
+    "categories": [1]
+  },
+  {
+    "number": 108,
+    "name": "getegid",
+    "description": "get group identity",
+    "categories": [1]
+  },
+  {
+    "number": 109,
+    "name": "setpgid",
+    "description": "set process group ID",
+    "categories": [1]
+  },
+  {
+    "number": 110,
+    "name": "getppid",
+    "description": "get the process ID of the parent of the calling process",
+    "categories": [1]
+  },
+  {
+    "number": 111,
+    "name": "getpgrp",
+    "description": "get process group",
+    "categories": [1]
+  },
+  {
+    "number": 112,
+    "name": "setsid",
+    "description": "creates a session and sets the process group ID",
+    "categories": [1]
+  },
+  {
+    "number": 113,
+    "name": "setreuid",
+    "description": "set real and/or effective user ID",
+    "categories": [1]
+  },
+  {
+    "number": 114,
+    "name": "setregid",
+    "description": "set real and/or effective group ID",
+    "categories": [1]
+  },
+  {
+    "number": 115,
+    "name": "getgroups",
+    "description": "get list of supplementary group IDs",
+    "categories": [1]
+  },
+  {
+    "number": 116,
+    "name": "setgroups",
+    "description": "set list of supplementary group IDs",
+    "categories": [1]
+  },
+  {
+    "number": 117,
+    "name": "setresuid",
+    "description": "set real, effective and saved user ID",
+    "categories": [1]
+  },
+  {
+    "number": 118,
+    "name": "getresuid",
+    "description": "get real, effective and saved user ID",
+    "categories": [1]
+  },
+  {
+    "number": 119,
+    "name": "setresgid",
+    "description": "set real, effective and saved group ID",
+    "categories": [1]
+  },
+  {
+    "number": 120,
+    "name": "getresgid",
+    "description": "get real, effective and saved group ID",
+    "categories": [1]
+  },
+  {
+    "number": 121,
+    "name": "getpgid",
+    "description": "get process group ID",
+    "categories": [1]
+  },
+  {
+    "number": 122,
+    "name": "setfsuid",
+    "description": "set user identity used for filesystem checks",
+    "categories": [1]
+  },
+  {
+    "number": 123,
+    "name": "setfsgid",
+    "description": "set group identity used for filesystem checks",
+    "categories": [1]
+  },
+  {
+    "number": 124,
+    "name": "getsid",
+    "description": "get session ID",
+    "categories": [1]
+  },
+  {
+    "number": 125,
+    "name": "capget",
+    "description": "get capabilities of a process",
+    "categories": [1]
+  },
+  {
+    "number": 126,
+    "name": "capset",
+    "description": "set capabilities of a process",
+    "categories": [1]
+  },
+  {
+    "number": 127,
+    "name": "rt_sigpending",
+    "description": "examine pending signals",
+    "categories": [1, 4]
+  },
+  {
+    "number": 128,
+    "name": "rt_sigtimedwait",
+    "description": "synchronously wait for signals",
+    "categories": [1, 4]
+  },
+  {
+    "number": 129,
+    "name": "rt_sigqueueinfo",
+    "description": "queue a signal and data to a process",
+    "categories": [1, 4]
+  },
+  {
+    "number": 130,
+    "name": "rt_sigsuspend",
+    "description": "wait for a signal",
+    "categories": [1, 4]
+  },
+  {
+    "number": 131,
+    "name": "sigaltstack",
+    "description": "set and/or get signal stack context",
+    "categories": [1, 2]
+  },
+  {
+    "number": 132,
+    "name": "utime",
+    "description": "change file last access and modification times",
+    "categories": [0]
+  },
+  {
+    "number": 133,
+    "name": "mknod",
+    "description": "create a special or ordinary file",
+    "categories": [0]
+  },
+  {
+    "number": 134,
+    "name": "uselib",
+    "description": "load shared library",
+    "categories": [1, 2]
+  },
+  {
+    "number": 135,
+    "name": "personality",
+    "description": "set the process execution domain",
+    "categories": [1]
+  },
+  {
+    "number": 136,
+    "name": "ustat",
+    "description": "get filesystem statistics",
+    "categories": [0]
+  },
+  {
+    "number": 137,
+    "name": "statfs",
+    "description": "get filesystem statistics",
+    "categories": [0]
+  },
+  {
+    "number": 138,
+    "name": "fstatfs",
+    "description": "get filesystem statistics",
+    "categories": [0]
+  },
+  {
+    "number": 139,
+    "name": "sysfs",
+    "description": "get filesystem type information",
+    "categories": [0]
+  },
+  {
+    "number": 140,
+    "name": "getpriority",
+    "description": "get program scheduling priority",
+    "categories": [1]
+  },
+  {
+    "number": 141,
+    "name": "setpriority",
+    "description": "set program scheduling priority",
+    "categories": [1]
+  },
+  {
+    "number": 142,
+    "name": "sched_setparam",
+    "description": "set scheduling parameters",
+    "categories": [1]
+  },
+  {
+    "number": 143,
+    "name": "sched_getparam",
+    "description": "get scheduling parameters",
+    "categories": [1]
+  },
+  {
+    "number": 144,
+    "name": "sched_setscheduler",
+    "description": "set scheduling policy and parameters",
+    "categories": [1]
+  },
+  {
+    "number": 145,
+    "name": "sched_getscheduler",
+    "description": "get scheduling policy and parameters",
+    "categories": [1]
+  },
+  {
+    "number": 146,
+    "name": "sched_get_priority_max",
+    "description": "get maximum scheduling priority",
+    "categories": [1]
+  },
+  {
+    "number": 147,
+    "name": "sched_get_priority_min",
+    "description": "get minimum scheduling priority",
+    "categories": [1]
+  },
+  {
+    "number": 148,
+    "name": "sched_rr_get_interval",
+    "description": "get the SCHED_RR interval for the named process",
+    "categories": [1]
+  },
+  {
+    "number": 149,
+    "name": "mlock",
+    "description": "disable paging for memory",
+    "categories": [2]
+  },
+  {
+    "number": 150,
+    "name": "munlock",
+    "description": "enable paging for memory",
+    "categories": [2]
+  },
+  {
+    "number": 151,
+    "name": "mlockall",
+    "description": "disable paging for all memory",
+    "categories": [2]
+  },
+  {
+    "number": 152,
+    "name": "munlockall",
+    "description": "enable paging for all memory",
+    "categories": [2]
+  },
+  {
+    "number": 153,
+    "name": "vhangup",
+    "description": "virtually hangup the current terminal",
+    "categories": [5]
+  },
+  {
+    "number": 154,
+    "name": "modify_ldt",
+    "description": "get or set a per-process LDT entry",
+    "categories": [1, 2]
+  },
+  {
+    "number": 155,
+    "name": "pivot_root",
+    "description": "change the root filesystem",
+    "categories": [0, 5]
+  },
+  {
+    "number": 156,
+    "name": "_sysctl",
+    "description": "read/write system parameters",
+    "categories": [5]
+  },
+  {
+    "number": 157,
+    "name": "prctl",
+    "description": "operations on a process",
+    "categories": [1]
+  },
+  {
+    "number": 158,
+    "name": "arch_prctl",
+    "description": "arch-specific process control",
+    "categories": [1, 5]
+  },
+  {
+    "number": 159,
+    "name": "adjtimex",
+    "description": "tune kernel clock",
+    "categories": [5]
+  },
+  {
+    "number": 160,
+    "name": "setrlimit",
+    "description": "set resource limits",
+    "categories": [1]
+  },
+  {
+    "number": 161,
+    "name": "chroot",
+    "description": "change root directory",
+    "categories": [0, 1]
+  },
+  {
+    "number": 162,
+    "name": "sync",
+    "description": "commit filesystem caches to disk",
+    "categories": [0]
+  },
+  {
+    "number": 163,
+    "name": "acct",
+    "description": "switch process accounting on or off",
+    "categories": [1]
+  },
+  {
+    "number": 164,
+    "name": "settimeofday",
+    "description": "set time",
+    "categories": [5]
+  },
+  {
+    "number": 165,
+    "name": "mount",
+    "description": "mount filesystem",
+    "categories": [0]
+  },
+  {
+    "number": 166,
+    "name": "umount2",
+    "description": "unmount filesystem",
+    "categories": [0]
+  },
+  {
+    "number": 167,
+    "name": "swapon",
+    "description": "start swapping to a file or device",
+    "categories": [2]
+  },
+  {
+    "number": 168,
+    "name": "swapoff",
+    "description": "stop swapping to a file or device",
+    "categories": [2]
+  },
+  {
+    "number": 169,
+    "name": "reboot",
+    "description": "reboot or enable/disable Ctrl-Alt-Del",
+    "categories": [5]
+  },
+  {
+    "number": 170,
+    "name": "sethostname",
+    "description": "set hostname",
+    "categories": [3, 5]
+  },
+  {
+    "number": 171,
+    "name": "setdomainname",
+    "description": "set domain name",
+    "categories": [3, 5]
+  },
+  {
+    "number": 172,
+    "name": "iopl",
+    "description": "change I/O privilege level",
+    "categories": [1, 5]
+  },
+  {
+    "number": 173,
+    "name": "ioperm",
+    "description": "set port input/output permissions",
+    "categories": [1, 5]
+  },
+  {
+    "number": 174,
+    "name": "create_module",
+    "description": "create a loadable module entry",
+    "categories": [5]
+  },
+  {
+    "number": 175,
+    "name": "init_module",
+    "description": "load a kernel module",
+    "categories": [5]
+  },
+  {
+    "number": 176,
+    "name": "delete_module",
+    "description": "unload a kernel module",
+    "categories": [5]
+  },
+  {
+    "number": 177,
+    "name": "get_kernel_syms",
+    "description": "retrieve exported kernel symbols",
+    "categories": [5]
+  },
+  {
+    "number": 178,
+    "name": "query_module",
+    "description": "query module information",
+    "categories": [5]
+  },
+  {
+    "number": 179,
+    "name": "quotactl",
+    "description": "manipulate disk quotas",
+    "categories": [0]
+  },
+  {
+    "number": 180,
+    "name": "nfsservctl",
+    "description": "syscall interface to the NFS server",
+    "categories": [0, 3]
+  },
+  {
+    "number": 181,
+    "name": "getpmsg",
+    "description": "get a message from a STREAMS file",
+    "categories": [3, 4]
+  },
+  {
+    "number": 182,
+    "name": "putpmsg",
+    "description": "send a message on a STREAMS file",
+    "categories": [3, 4]
+  },
+  {
+    "number": 183,
+    "name": "afs_syscall",
+    "description": "Andrew File System syscall",
+    "categories": [0]
+  },
+  {
+    "number": 184,
+    "name": "tuxcall",
+    "description": "TUX (Threaded linUX web server) syscall",
+    "categories": [3]
+  },
+  {
+    "number": 185,
+    "name": "security",
+    "description": "Security-related syscall",
+    "categories": [5]
+  },
+  {
+    "number": 186,
+    "name": "gettid",
+    "description": "get thread identification",
+    "categories": [1]
+  },
+  {
+    "number": 187,
+    "name": "readahead",
+    "description": "initiate a read-ahead on a file",
+    "categories": [0, 2]
+  },
+  {
+    "number": 188,
+    "name": "setxattr",
+    "description": "set an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 189,
+    "name": "lsetxattr",
+    "description": "set an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 190,
+    "name": "fsetxattr",
+    "description": "set an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 191,
+    "name": "getxattr",
+    "description": "get an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 192,
+    "name": "lgetxattr",
+    "description": "get an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 193,
+    "name": "fgetxattr",
+    "description": "get an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 194,
+    "name": "listxattr",
+    "description": "list extended attribute names",
+    "categories": [0]
+  },
+  {
+    "number": 195,
+    "name": "llistxattr",
+    "description": "list extended attribute names",
+    "categories": [0]
+  },
+  {
+    "number": 196,
+    "name": "flistxattr",
+    "description": "list extended attribute names",
+    "categories": [0]
+  },
+  {
+    "number": 197,
+    "name": "removexattr",
+    "description": "remove an extended attribute",
+    "categories": [0]
+  },
+  {
+    "number": 198,
+    "name": "lremovexattr",
+    "description": "remove an extended attribute",
+    "categories": [0]
+  },
+  {
+    "number": 199,
+    "name": "fremovexattr",
+    "description": "remove an extended attribute",
+    "categories": [0]
+  },
+  {
+    "number": 200,
+    "name": "tkill",
+    "description": "send a signal to a thread",
+    "categories": [1, 4]
+  },
+  {
+    "number": 201,
+    "name": "time",
+    "description": "get time in seconds",
+    "categories": [5]
+  },
+  {
+    "number": 202,
+    "name": "futex",
+    "description": "fast user-space locking",
+    "categories": [1, 4]
+  },
+  {
+    "number": 203,
+    "name": "sched_setaffinity",
+    "description": "set a thread's CPU affinity mask",
+    "categories": [1]
+  },
+  {
+    "number": 204,
+    "name": "sched_getaffinity",
+    "description": "get a thread's CPU affinity mask",
+    "categories": [1]
+  },
+  {
+    "number": 205,
+    "name": "set_thread_area",
+    "description": "set a GDT entry for a thread-local storage",
+    "categories": [1, 2]
+  },
+  {
+    "number": 206,
+    "name": "io_setup",
+    "description": "create an asynchronous I/O context",
+    "categories": [0]
+  },
+  {
+    "number": 207,
+    "name": "io_destroy",
+    "description": "destroy an asynchronous I/O context",
+    "categories": [0]
+  },
+  {
+    "number": 208,
+    "name": "io_getevents",
+    "description": "read asynchronous I/O events from the completion queue",
+    "categories": [0]
+  },
+  {
+    "number": 209,
+    "name": "io_submit",
+    "description": "submit asynchronous I/O blocks",
+    "categories": [0]
+  },
+  {
+    "number": 210,
+    "name": "io_cancel",
+    "description": "cancel an outstanding asynchronous I/O operation",
+    "categories": [0]
+  },
+  {
+    "number": 211,
+    "name": "get_thread_area",
+    "description": "get a GDT entry for a thread-local storage",
+    "categories": [1, 2]
+  },
+  {
+    "number": 212,
+    "name": "lookup_dcookie",
+    "description": "return a directory entry's path",
+    "categories": [0]
+  },
+  {
+    "number": 213,
+    "name": "epoll_create",
+    "description": "open an epoll file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 214,
+    "name": "epoll_ctl_old",
+    "description": "control interface for an epoll file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 215,
+    "name": "epoll_wait_old",
+    "description": "wait for an I/O event on an epoll file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 216,
+    "name": "remap_file_pages",
+    "description": "create a nonlinear file mapping",
+    "categories": [0, 2]
+  },
+  {
+    "number": 217,
+    "name": "getdents64",
+    "description": "get directory entries",
+    "categories": [0]
+  },
+  {
+    "number": 218,
+    "name": "set_tid_address",
+    "description": "set pointer to thread ID",
+    "categories": [1]
+  },
+  {
+    "number": 219,
+    "name": "restart_syscall",
+    "description": "restart a system call",
+    "categories": [1, 5]
+  },
+  {
+    "number": 220,
+    "name": "semtimedop",
+    "description": "System V semaphore operations",
+    "categories": [4]
+  },
+  {
+    "number": 221,
+    "name": "fadvise64",
+    "description": "predeclare an access pattern for file data",
+    "categories": [0, 2]
+  },
+  {
+    "number": 222,
+    "name": "timer_create",
+    "description": "create a POSIX per-process timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 223,
+    "name": "timer_settime",
+    "description": "arm/disarm a POSIX per-process timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 224,
+    "name": "timer_gettime",
+    "description": "fetch state of a POSIX per-process timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 225,
+    "name": "timer_getoverrun",
+    "description": "get overrun count for a POSIX per-process timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 226,
+    "name": "timer_delete",
+    "description": "delete a POSIX per-process timer",
+    "categories": [1, 5]
+  },
+  {
+    "number": 227,
+    "name": "clock_settime",
+    "description": "set the time of a clock",
+    "categories": [5]
+  },
+  {
+    "number": 228,
+    "name": "clock_gettime",
+    "description": "get the time of a clock",
+    "categories": [5]
+  },
+  {
+    "number": 229,
+    "name": "clock_getres",
+    "description": "get the resolution of a clock",
+    "categories": [5]
+  },
+  {
+    "number": 230,
+    "name": "clock_nanosleep",
+    "description": "high-resolution sleep with a specific clock",
+    "categories": [1, 5]
+  },
+  {
+    "number": 231,
+    "name": "exit_group",
+    "description": "exit all threads in a process",
+    "categories": [1]
+  },
+  {
+    "number": 232,
+    "name": "epoll_wait",
+    "description": "wait for an I/O event on an epoll file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 233,
+    "name": "epoll_ctl",
+    "description": "control interface for an epoll file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 234,
+    "name": "tgkill",
+    "description": "send a signal to a thread group",
+    "categories": [1, 4]
+  },
+  {
+    "number": 235,
+    "name": "utimes",
+    "description": "change file last access and modification times",
+    "categories": [0]
+  },
+  {
+    "number": 236,
+    "name": "vserver",
+    "description": "Linux-VServer related syscall",
+    "categories": [1, 5]
+  },
+  {
+    "number": 237,
+    "name": "mbind",
+    "description": "set memory policy for a memory range",
+    "categories": [2]
+  },
+  {
+    "number": 238,
+    "name": "set_mempolicy",
+    "description": "set default NUMA memory policy for a thread",
+    "categories": [2]
+  },
+  {
+    "number": 239,
+    "name": "get_mempolicy",
+    "description": "retrieve NUMA memory policy for a thread",
+    "categories": [2]
+  },
+  {
+    "number": 240,
+    "name": "mq_open",
+    "description": "open a POSIX message queue",
+    "categories": [4]
+  },
+  {
+    "number": 241,
+    "name": "mq_unlink",
+    "description": "remove a POSIX message queue",
+    "categories": [4]
+  },
+  {
+    "number": 242,
+    "name": "mq_timedsend",
+    "description": "send a message to a POSIX message queue",
+    "categories": [4]
+  },
+  {
+    "number": 243,
+    "name": "mq_timedreceive",
+    "description": "receive a message from a POSIX message queue",
+    "categories": [4]
+  },
+  {
+    "number": 244,
+    "name": "mq_notify",
+    "description": "register for notification when a message is available",
+    "categories": [4]
+  },
+  {
+    "number": 245,
+    "name": "mq_getsetattr",
+    "description": "get/set POSIX message queue attributes",
+    "categories": [4]
+  },
+  {
+    "number": 246,
+    "name": "kexec_load",
+    "description": "load a new kernel for later execution",
+    "categories": [5]
+  },
+  {
+    "number": 247,
+    "name": "waitid",
+    "description": "wait for process to change state",
+    "categories": [1]
+  },
+  {
+    "number": 248,
+    "name": "add_key",
+    "description": "add a key to the kernel's key management facility",
+    "categories": [5]
+  },
+  {
+    "number": 249,
+    "name": "request_key",
+    "description": "request a key from the kernel's key management facility",
+    "categories": [5]
+  },
+  {
+    "number": 250,
+    "name": "keyctl",
+    "description": "manipulate the kernel's key management facility",
+    "categories": [5]
+  },
+  {
+    "number": 251,
+    "name": "ioprio_set",
+    "description": "set I/O scheduling class and priority",
+    "categories": [0, 1]
+  },
+  {
+    "number": 252,
+    "name": "ioprio_get",
+    "description": "get I/O scheduling class and priority",
+    "categories": [0, 1]
+  },
+  {
+    "number": 253,
+    "name": "inotify_init",
+    "description": "initialize an inotify instance",
+    "categories": [0]
+  },
+  {
+    "number": 254,
+    "name": "inotify_add_watch",
+    "description": "add a watch to an inotify instance",
+    "categories": [0]
+  },
+  {
+    "number": 255,
+    "name": "inotify_rm_watch",
+    "description": "remove a watch from an inotify instance",
+    "categories": [0]
+  },
+  {
+    "number": 256,
+    "name": "migrate_pages",
+    "description": "migrate pages from one set of nodes to another",
+    "categories": [2]
+  },
+  {
+    "number": 257,
+    "name": "openat",
+    "description": "open a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 258,
+    "name": "mkdirat",
+    "description": "create a directory relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 259,
+    "name": "mknodat",
+    "description": "create a special or ordinary file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 260,
+    "name": "fchownat",
+    "description": "change ownership of a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 261,
+    "name": "futimesat",
+    "description": "change timestamps of a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 262,
+    "name": "newfstatat",
+    "description": "get file status relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 263,
+    "name": "unlinkat",
+    "description": "remove a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 264,
+    "name": "renameat",
+    "description": "rename a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 265,
+    "name": "linkat",
+    "description": "create a link to a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 266,
+    "name": "symlinkat",
+    "description": "create a symbolic link relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 267,
+    "name": "readlinkat",
+    "description": "read value of a symbolic link relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 268,
+    "name": "fchmodat",
+    "description": "change permissions of a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 269,
+    "name": "faccessat",
+    "description": "check user's permissions for a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 270,
+    "name": "pselect6",
+    "description": "synchronous I/O multiplexing",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 271,
+    "name": "ppoll",
+    "description": "wait for some event on a file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 272,
+    "name": "unshare",
+    "description": "disassociate parts of the process execution context",
+    "categories": [1]
+  },
+  {
+    "number": 273,
+    "name": "set_robust_list",
+    "description": "set list of robust futexes",
+    "categories": [1, 4]
+  },
+  {
+    "number": 274,
+    "name": "get_robust_list",
+    "description": "get list of robust futexes",
+    "categories": [1, 4]
+  },
+  {
+    "number": 275,
+    "name": "splice",
+    "description": "splice data to/from a pipe",
+    "categories": [0, 4]
+  },
+  {
+    "number": 276,
+    "name": "tee",
+    "description": "duplicate pipe content",
+    "categories": [0, 4]
+  },
+  {
+    "number": 277,
+    "name": "sync_file_range",
+    "description": "sync a file segment with disk",
+    "categories": [0]
+  },
+  {
+    "number": 278,
+    "name": "vmsplice",
+    "description": "splice user pages to/from a pipe",
+    "categories": [0, 2, 4]
+  },
+  {
+    "number": 279,
+    "name": "move_pages",
+    "description": "move pages of a process to another node",
+    "categories": [2]
+  },
+  {
+    "number": 280,
+    "name": "utimensat",
+    "description": "change file timestamps with nanosecond precision",
+    "categories": [0]
+  },
+  {
+    "number": 281,
+    "name": "epoll_pwait",
+    "description": "wait for an I/O event on an epoll file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 282,
+    "name": "signalfd",
+    "description": "create a file descriptor for accepting signals",
+    "categories": [1, 4]
+  },
+  {
+    "number": 283,
+    "name": "timerfd_create",
+    "description": "create a file descriptor for timer notifications",
+    "categories": [4, 5]
+  },
+  {
+    "number": 284,
+    "name": "eventfd",
+    "description": "create a file descriptor for event notifications",
+    "categories": [4]
+  },
+  {
+    "number": 285,
+    "name": "fallocate",
+    "description": "manipulate file space",
+    "categories": [0]
+  },
+  {
+    "number": 286,
+    "name": "timerfd_settime",
+    "description": "arm/disarm a timer that notifies via a file descriptor",
+    "categories": [4, 5]
+  },
+  {
+    "number": 287,
+    "name": "timerfd_gettime",
+    "description": "fetch state of a timer that notifies via a file descriptor",
+    "categories": [4, 5]
+  },
+  {
+    "number": 288,
+    "name": "accept4",
+    "description": "accept a connection on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 289,
+    "name": "signalfd4",
+    "description": "create a file descriptor for accepting signals",
+    "categories": [1, 4]
+  },
+  {
+    "number": 290,
+    "name": "eventfd2",
+    "description": "create a file descriptor for event notifications",
+    "categories": [4]
+  },
+  {
+    "number": 291,
+    "name": "epoll_create1",
+    "description": "open an epoll file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 292,
+    "name": "dup3",
+    "description": "duplicate a file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 293,
+    "name": "pipe2",
+    "description": "create pipe",
+    "categories": [4]
+  },
+  {
+    "number": 294,
+    "name": "inotify_init1",
+    "description": "initialize an inotify instance",
+    "categories": [0]
+  },
+  {
+    "number": 295,
+    "name": "preadv",
+    "description": "read data into multiple buffers",
+    "categories": [0]
+  },
+  {
+    "number": 296,
+    "name": "pwritev",
+    "description": "write data from multiple buffers",
+    "categories": [0]
+  },
+  {
+    "number": 297,
+    "name": "rt_tgsigqueueinfo",
+    "description": "queue a signal and data to a thread group",
+    "categories": [1, 4]
+  },
+  {
+    "number": 298,
+    "name": "perf_event_open",
+    "description": "set up performance monitoring",
+    "categories": [5]
+  },
+  {
+    "number": 299,
+    "name": "recvmmsg",
+    "description": "receive multiple messages on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 300,
+    "name": "fanotify_init",
+    "description": "create and initialize fanotify group",
+    "categories": [0]
+  },
+  {
+    "number": 301,
+    "name": "fanotify_mark",
+    "description": "add, remove, or modify an fanotify mark on a filesystem object",
+    "categories": [0]
+  },
+  {
+    "number": 302,
+    "name": "prlimit64",
+    "description": "set/get resource limits",
+    "categories": [1]
+  },
+  {
+    "number": 303,
+    "name": "name_to_handle_at",
+    "description": "obtain a handle for a pathname",
+    "categories": [0]
+  },
+  {
+    "number": 304,
+    "name": "open_by_handle_at",
+    "description": "open a file by handle",
+    "categories": [0]
+  },
+  {
+    "number": 305,
+    "name": "clock_adjtime",
+    "description": "tune a clock",
+    "categories": [5]
+  },
+  {
+    "number": 306,
+    "name": "syncfs",
+    "description": "commit filesystem caches to disk",
+    "categories": [0]
+  },
+  {
+    "number": 307,
+    "name": "sendmmsg",
+    "description": "send multiple messages on a socket",
+    "categories": [3]
+  },
+  {
+    "number": 308,
+    "name": "setns",
+    "description": "reassociate thread with a namespace",
+    "categories": [1]
+  },
+  {
+    "number": 309,
+    "name": "getcpu",
+    "description": "determine CPU and NUMA node on which the calling thread is running",
+    "categories": [1, 5]
+  },
+  {
+    "number": 310,
+    "name": "process_vm_readv",
+    "description": "read from another process's memory",
+    "categories": [1, 2]
+  },
+  {
+    "number": 311,
+    "name": "process_vm_writev",
+    "description": "write to another process's memory",
+    "categories": [1, 2]
+  },
+  {
+    "number": 312,
+    "name": "kcmp",
+    "description": "compare two processes",
+    "categories": [1]
+  },
+  {
+    "number": 313,
+    "name": "finit_module",
+    "description": "load a kernel module",
+    "categories": [5]
+  },
+  {
+    "number": 314,
+    "name": "sched_setattr",
+    "description": "set scheduling policy and attributes",
+    "categories": [1]
+  },
+  {
+    "number": 315,
+    "name": "sched_getattr",
+    "description": "get scheduling policy and attributes",
+    "categories": [1]
+  },
+  {
+    "number": 316,
+    "name": "renameat2",
+    "description": "rename a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 317,
+    "name": "seccomp",
+    "description": "operate on seccomp state of the process",
+    "categories": [1]
+  },
+  {
+    "number": 318,
+    "name": "getrandom",
+    "description": "obtain a series of random bytes",
+    "categories": [5]
+  },
+  {
+    "number": 319,
+    "name": "memfd_create",
+    "description": "create an anonymous file",
+    "categories": [2]
+  },
+  {
+    "number": 320,
+    "name": "kexec_file_load",
+    "description": "load a new kernel for later execution",
+    "categories": [5]
+  },
+  {
+    "number": 321,
+    "name": "bpf",
+    "description": "perform a command on an eBPF map or program",
+    "categories": [3, 5]
+  },
+  {
+    "number": 322,
+    "name": "execveat",
+    "description": "execute program relative to a directory file descriptor",
+    "categories": [1]
+  },
+  {
+    "number": 323,
+    "name": "userfaultfd",
+    "description": "create a file descriptor for handling page faults in user space",
+    "categories": [2]
+  },
+  {
+    "number": 324,
+    "name": "membarrier",
+    "description": "issue memory barriers on a set of threads",
+    "categories": [1, 2]
+  },
+  {
+    "number": 325,
+    "name": "mlock2",
+    "description": "disable paging for memory",
+    "categories": [2]
+  },
+  {
+    "number": 326,
+    "name": "copy_file_range",
+    "description": "copy a range of data from one file to another",
+    "categories": [0]
+  },
+  {
+    "number": 327,
+    "name": "preadv2",
+    "description": "read data into multiple buffers",
+    "categories": [0]
+  },
+  {
+    "number": 328,
+    "name": "pwritev2",
+    "description": "write data from multiple buffers",
+    "categories": [0]
+  },
+  {
+    "number": 329,
+    "name": "pkey_mprotect",
+    "description": "set protection on a region of memory, with a protection key",
+    "categories": [2]
+  },
+  {
+    "number": 330,
+    "name": "pkey_alloc",
+    "description": "allocate a protection key",
+    "categories": [2]
+  },
+  {
+    "number": 331,
+    "name": "pkey_free",
+    "description": "free a protection key",
+    "categories": [2]
+  },
+  {
+    "number": 332,
+    "name": "statx",
+    "description": "get file status (extended)",
+    "categories": [0]
+  },
+  {
+    "number": 333,
+    "name": "io_pgetevents",
+    "description": "read asynchronous I/O events from the completion queue",
+    "categories": [0]
+  },
+  {
+    "number": 334,
+    "name": "rseq",
+    "description": "restartable sequences",
+    "categories": [1, 5]
+  },
+  {
+    "number": 335,
+    "name": "uretprobe",
+    "description": "user-space return probe",
+    "categories": [1, 5]
+  },
+  {
+    "number": 424,
+    "name": "pidfd_send_signal",
+    "description": "send a signal to a process specified by a file descriptor",
+    "categories": [1, 4]
+  },
+  {
+    "number": 425,
+    "name": "io_uring_setup",
+    "description": "setup a new io_uring instance",
+    "categories": [0]
+  },
+  {
+    "number": 426,
+    "name": "io_uring_enter",
+    "description": "initiate and/or complete I/O operations",
+    "categories": [0]
+  },
+  {
+    "number": 427,
+    "name": "io_uring_register",
+    "description": "register files or user buffers for asynchronous I/O",
+    "categories": [0]
+  },
+  {
+    "number": 428,
+    "name": "open_tree",
+    "description": "open a directory tree",
+    "categories": [0]
+  },
+  {
+    "number": 429,
+    "name": "move_mount",
+    "description": "move a mount",
+    "categories": [0]
+  },
+  {
+    "number": 430,
+    "name": "fsopen",
+    "description": "open a filesystem by name",
+    "categories": [0]
+  },
+  {
+    "number": 431,
+    "name": "fsconfig",
+    "description": "configure a filesystem",
+    "categories": [0]
+  },
+  {
+    "number": 432,
+    "name": "fsmount",
+    "description": "mount a filesystem",
+    "categories": [0]
+  },
+  {
+    "number": 433,
+    "name": "fspick",
+    "description": "pick a filesystem",
+    "categories": [0]
+  },
+  {
+    "number": 434,
+    "name": "pidfd_open",
+    "description": "open a process file descriptor",
+    "categories": [1]
+  },
+  {
+    "number": 435,
+    "name": "clone3",
+    "description": "create a child process",
+    "categories": [1]
+  },
+  {
+    "number": 436,
+    "name": "close_range",
+    "description": "close a range of file descriptors",
+    "categories": [0]
+  },
+  {
+    "number": 437,
+    "name": "openat2",
+    "description": "open and possibly create a file",
+    "categories": [0]
+  },
+  {
+    "number": 438,
+    "name": "pidfd_getfd",
+    "description": "get a file descriptor from another process",
+    "categories": [0, 1]
+  },
+  {
+    "number": 439,
+    "name": "faccessat2",
+    "description": "check user's permissions for a file",
+    "categories": [0]
+  },
+  {
+    "number": 440,
+    "name": "process_madvise",
+    "description": "give advice about use of memory to a process",
+    "categories": [1, 2]
+  },
+  {
+    "number": 441,
+    "name": "epoll_pwait2",
+    "description": "wait for an I/O event on an epoll file descriptor",
+    "categories": [0, 3, 4]
+  },
+  {
+    "number": 442,
+    "name": "mount_setattr",
+    "description": "set mount attributes",
+    "categories": [0]
+  },
+  {
+    "number": 443,
+    "name": "quotactl_fd",
+    "description": "manipulate disk quotas for a filesystem identified by a file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 444,
+    "name": "landlock_create_ruleset",
+    "description": "create a Landlock ruleset",
+    "categories": [1]
+  },
+  {
+    "number": 445,
+    "name": "landlock_add_rule",
+    "description": "add a rule to a Landlock ruleset",
+    "categories": [1]
+  },
+  {
+    "number": 446,
+    "name": "landlock_restrict_self",
+    "description": "restrict the current process's abilities with Landlock",
+    "categories": [1]
+  },
+  {
+    "number": 447,
+    "name": "memfd_secret",
+    "description": "create an anonymous file in secret memory",
+    "categories": [2]
+  },
+  {
+    "number": 448,
+    "name": "process_mrelease",
+    "description": "release memory of another process",
+    "categories": [1, 2]
+  },
+  {
+    "number": 449,
+    "name": "futex_waitv",
+    "description": "wait on multiple futexes",
+    "categories": [1, 4]
+  },
+  {
+    "number": 450,
+    "name": "set_mempolicy_home_node",
+    "description": "set the home node for a memory policy",
+    "categories": [2]
+  },
+  {
+    "number": 451,
+    "name": "cachestat",
+    "description": "get cache statistics for a file",
+    "categories": [0, 2]
+  },
+  {
+    "number": 452,
+    "name": "fchmodat2",
+    "description": "change permissions of a file relative to a directory file descriptor",
+    "categories": [0]
+  },
+  {
+    "number": 453,
+    "name": "map_shadow_stack",
+    "description": "map a shadow stack",
+    "categories": [1, 2]
+  },
+  {
+    "number": 454,
+    "name": "futex_wake",
+    "description": "wake up threads waiting on a futex",
+    "categories": [1, 4]
+  },
+  {
+    "number": 455,
+    "name": "futex_wait",
+    "description": "wait for a futex to be woken",
+    "categories": [1, 4]
+  },
+  {
+    "number": 456,
+    "name": "futex_requeue",
+    "description": "requeue a waiter from one futex to another",
+    "categories": [1, 4]
+  },
+  {
+    "number": 457,
+    "name": "statmount",
+    "description": "get mount information",
+    "categories": [0]
+  },
+  {
+    "number": 458,
+    "name": "listmount",
+    "description": "list mounts",
+    "categories": [0]
+  },
+  {
+    "number": 459,
+    "name": "lsm_get_self_attr",
+    "description": "get attributes of the current process's LSM context",
+    "categories": [1, 5]
+  },
+  {
+    "number": 460,
+    "name": "lsm_set_self_attr",
+    "description": "set attributes of the current process's LSM context",
+    "categories": [1, 5]
+  },
+  {
+    "number": 461,
+    "name": "lsm_list_modules",
+    "description": "list the loaded LSMs",
+    "categories": [5]
+  },
+  {
+    "number": 462,
+    "name": "mseal",
+    "description": "seal a memory mapping",
+    "categories": [2]
+  },
+  {
+    "number": 463,
+    "name": "setxattrat",
+    "description": "set an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 464,
+    "name": "getxattrat",
+    "description": "get an extended attribute value",
+    "categories": [0]
+  },
+  {
+    "number": 465,
+    "name": "listxattrat",
+    "description": "list extended attribute names",
+    "categories": [0]
+  },
+  {
+    "number": 466,
+    "name": "removexattrat",
+    "description": "remove an extended attribute",
+    "categories": [0]
+  },
+  {
+    "number": 467,
+    "name": "open_tree_attr",
+    "description": "open a directory tree with attributes",
+    "categories": [0]
+  }
+]
